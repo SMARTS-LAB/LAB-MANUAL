@@ -1,0 +1,5 @@
+python-docx>=1.1
+Pillow>=10.0
+pytest>=8.0
+# PDF on Windows/macOS through Microsoft Word (on Linux install LibreOffice instead):
+docx2pdf>=0.1.8; sys_platform == "win32" or sys_platform == "darwin"
