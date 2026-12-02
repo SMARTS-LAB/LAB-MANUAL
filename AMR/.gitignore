@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# ROS 2 build output if someone builds a package in place
+build/
+install/
+log/
+# Word lock files
+~$*.docx

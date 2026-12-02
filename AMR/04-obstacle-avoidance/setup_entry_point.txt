@@ -1,0 +1,9 @@
+# In ~/lyra_ws/src/lyra_control/setup.py, inside entry_points -> 'console_scripts', add the last line:
+entry_points={
+    'console_scripts': [
+        'cmd_vel_mux = lyra_control.cmd_vel_mux:main',
+        'joy_teleop_wrapper = lyra_control.joy_teleop_wrapper:main',
+        'obstacle_avoid = lyra_control.obstacle_avoidance:main',
+    ],
+},
+# For v2, copy obstacle_avoidance_v2.py over obstacle_avoidance.py (same entry point).
